@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tmux Subagents"
+  short_description: "Coordinate subagents in tmux panes."
+  default_prompt: "Use $tmux-subagents to run a subagent in tmux and wait for its done-file signal."
